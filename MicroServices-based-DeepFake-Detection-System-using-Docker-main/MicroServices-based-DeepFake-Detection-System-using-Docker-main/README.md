@@ -57,7 +57,7 @@ The services are containerized using Docker and communicate through a FastAPI-ba
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/Shashi-R-03/deepfake-detection-system.git
+git clone https://github.com/vanajasathish9032/Deeppfake-detection-system-using-docker.git
 cd deepfake-detection-system
 ```
 
@@ -153,4 +153,4 @@ This project is licensed under the MIT License. See the LICENSE file for details
 
 If you have any queries, suggestions, or need help regarding this project, feel free to reach out.  
 **📧 Mail me — I’ll be happy to help!**  
-📮 Email: shashirathod2307@gmail.com
+📮 Email: sathish903250@gmail.com
